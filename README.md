@@ -1,5 +1,7 @@
 # Carpark SG
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=singapore-ev-chargers)
+
 **When** parking near you is cheapest — not just where it is. Search a place, say how long you are
 staying, and the first thing the app tells you is the hour to arrive:
 
